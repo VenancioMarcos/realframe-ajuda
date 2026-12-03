@@ -5,13 +5,13 @@ Consulte primeiro o [guia do usuário](GUIA-DO-USUARIO.md) e as
 
 ## Canal de atendimento
 
-O endereço público de suporte está em confirmação e será informado nesta
-página. Até essa confirmação, não utilize comentários públicos do GitHub
-para enviar dados da sua conta, informações financeiras ou documentos.
+**Vena IA — [contato.venaia@gmail.com](mailto:contato.venaia@gmail.com)**
 
-Esta central não recebe pedidos privados de reembolso, alteração de conta
-ou exclusão de dados. O procedimento e o canal privado apropriados precisam
-estar publicados antes que essas solicitações sejam encaminhadas.
+Utilize esse e-mail para dúvidas e para solicitar orientação sobre pedidos,
+reembolsos, acesso à conta ou tratamento dos seus dados. O envio de uma
+solicitação não representa confirmação automática da sua conclusão.
+Não publique dados da sua conta, informações financeiras ou documentos
+em comentários públicos do GitHub.
 
 ## Como descrever um problema
 
